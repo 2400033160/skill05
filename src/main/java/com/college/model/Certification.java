@@ -1,0 +1,21 @@
+package com.college.model;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Certification {
+
+    private int id;
+    private String name;
+    private String dateOfCompletion;
+
+    public Certification() {
+        this.id = 1001;
+        this.name = "Spring Core";
+        this.dateOfCompletion = "2026";
+    }
+
+    public int getId() { return id; }
+    public String getName() { return name; }
+    public String getDateOfCompletion() { return dateOfCompletion; }
+}
